@@ -1,0 +1,35 @@
+2026-12-28T03:20:21Z
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+Palomar tool fingerprints
+verify_submission 5671baebca65422b9d2d7f76f623aa7c7475f236ffd2d68d1eecef04a333cc9e
+submission_contract 264b7da57bd099b7cd4da15b580b32978671a60b8b396c60920f584176224cc3
+source_requirements 971950a45500ad8ba8c9061eb51716bc1c38f411ff877c447b6de527b23d2c6d
+con-ron v4.37.0-rc2 sha256=ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de
+Apache-2.0 sha256=cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+checkout files=280 bytes=1976535 limit=524288000
+proof, configuration and script inputs=263 sha256=8961854a178848eed18b3a4c312db259bdf2d88a8af1aab0e57c529cbc1c8345
+Palomar source rules (local) {'schema_version': 1, 'module_required': True, 'maximum_lines': 10000, 'files_checked': 250}, maximum=995
+Challenge lines=903 bytes=47026
+Solution import closure=248 project modules, independent of Challenge
+matched statement texts=37 private specification slots=37
+proof source declarations with forbidden primitives or extra axioms=0
+formalization.yaml passes Palomar's mechanical metadata contract
+dependency Cli 50810f72af7618bee62fe9800dc26e806c188703
+dependency LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+dependency Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+dependency aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+dependency batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+dependency importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+dependency mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+dependency plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+dependency proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+Challenge source dependencies 2 {'source_count': 2, 'dependencies': [{'repository': 'leanprover-community/mathlib4', 'provenance': 'allowlisted'}], 'untrusted_sources': [], 'trust_level': 'high'}
+Build completed successfully (18749 jobs).
+incremental status=0 seconds=5.02 largest_child_maxrss_KiB=997228 sampled_tree_rss_KiB=993472 sampled_simultaneous_lean=0 samples=6
+#check verified types=37
+#print axioms checked=177 standard whitelist only, sha256=873b97b785945fae3d03ae889d08ded04849d53f3f691cdcfc3895da90c26d83
+873b97b785945fae3d03ae889d08ded04849d53f3f691cdcfc3895da90c26d83  .lake/rebased.lJFopode/axioms.log
+3f0583080f54837fbc5bca564fca17f2bd1cc87d07e3d802e10338c2a6da128a  logs/clean37.log
+004e582661e26cd453df6103b75d118c4d2aa44305bb0057776382c817935fbf  CubicXY/MixerEntries.lean
+2026-12-28T03:20:29Z

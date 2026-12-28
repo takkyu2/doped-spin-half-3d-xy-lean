@@ -1,0 +1,364 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Bose–Einstein Condensation and Superfluid Stiffness of the Three-Dimensional Spin-1/2 XY Model in a Longitudinal Field",
+    "description": "We formally prove Bose–Einstein condensation, off-diagonal long-range order, strictly positive periodic superfluid stiffness (helicity modulus), and a strictly positive optical Drude weight for the nearest-neighbor spin-1/2 quantum XY model (hard-core lattice Bose gas with zero density-density interaction) on every three-dimensional simple cubic torus Λ_ℓ = (ℤ/ℓℤ)³ of arbitrary integer side ℓ = L + 4 ≥ 4, including all odd side lengths, without using reflection positivity. Writing b_x = S_x^-, b_x† = S_x^+, n_x = b_x† b_x = S_x^z + 1/2, hopping t = J/2 > 0, and chemical potential μ = h, the finite Hamiltonian is H_ℓ = -t ∑_{x ∈ Λ_ℓ} ∑_{a=1}^3 (b_x† b_{x+e_a} + b_{x+e_a}† b_x) - μ ∑_x n_x, counting each undirected nearest-neighbor bond once. All 37 public comparison targets in the CubicXY namespace are proved from first principles in Lean 4.36.0 using only Lean's three standard axioms. (1) Simple-cubic walks and scalar thermal duality (six_returns, walk_decay, walk_tail, dispersion_returns, thermal_dual): exact evaluation of the first six return fractions, polynomial return decay 9 n³ R_n² < 1 for n ≥ 2, summable tail bound ∑_{n<N} R_n ≤ 27413/20736 + 3/10, exact trigonometric moments on every torus with 2 n d < ℓ, and the Young-type thermal duality inequality. (2) Zero-temperature grand-canonical thermodynamics, BEC, and Drude weight (nonvacuity, thermodynamic, periodic, interior, neutral, cooling, smooth_pressure, equation_of_state, longitudinal_sign, ground_order, optical_limit, ground_drude): across the full unsaturated band -6t < μ < 6t (-3J < h < 3J, ξ = 1 - |μ|/(6t)), the zero-temperature pressure is C¹, its derivative maps (-6t, 6t) continuously and strictly increasingly onto (0, 1) with ρ(0) = 1/2 (so the longitudinal magnetization ⟨S_0^z⟩ = ρ - 1/2 carries the sign of h), all translation-invariant minimizers agree on every charge-neutral local observable and finite ground vectors (including superpositions at sector crossings) converge uniformly on all neutral words, and every minimizer satisfies m > r/300 ≥ ξ/1200 > 0 with cofinite correlation limit g(x) → m, uniform finite row-mean convergence, and an isotropic volume-first optical Drude weight D satisfying 2 t r / 300² < 2 t m² / G ≤ D ≤ 2 t G ≤ 2 t r. (3) Arbitrary canonical ground-state sequences and zero-temperature periodic stiffness (ground_sectors, real_finite_order, canonical_ground, finite_twist, ground_stiffness, canonical_stiffness): every particle count 0 ≤ n ≤ ℓ³ is supported by a chemical potential, ground particle counts at any fixed field differ by at most one, the normalized complex row sum is real, and for every interior density 0 < ρ < 1 and every admissible single-sector sequence N_ℓ / ℓ³ → ρ (with no rounding or rate constraint), local words, zero-mode condensate m > r/300, and optical Drude weight D agree with the unique matching field μ. In both ensembles and every coordinate axis k, the twisted finite-volume ground energy F_ℓ(a) is twice differentiable at a = 0 (including at sector crossings) with equivalent total-twist conversion φ = ℓ a and obeys 0 < 2 t (m/6)⁴ ≤ liminf_ℓ Υ_ℓ ≤ limsup_ℓ Υ_ℓ ≤ D. (4) Fixed positive temperature (thermal_pressure, thermal_equation, thermal_canonical, thermal_twist, thermal_optics, thermal_order, thermal_field_order, thermal_fixed_order, thermal_field_stiffness, thermal_fixed_stiffness): for every 0 < T ≤ t, the periodic Gibbs pressure is C¹ with derivative mapping ℝ continuously and strictly increasingly onto (0, 1) (preserving the sign of ⟨S_0^z⟩), every prescribed canonical sequence N_ℓ / ℓ³ → ρ converges locally to the unique grand-canonical equilibrium state with Legendre free-energy density p(μ) - μ ρ, and the volume-first thermal optical limit D ∈ [0, 2 t G] is common across all three axes and matching ensembles. In the explicit grand-canonical window 0 < T/t ≤ ξ²/25000 (giving r ≥ ξ/5 and m > ξ/1200) and the explicit canonical window 0 < T/t ≤ r²/1000 (giving m > r/300, r = min(ρ, 1 - ρ)), both ensembles satisfy 0 < liminf_ℓ Υ_ℓ ≤ limsup_ℓ Υ_ℓ ≤ D ≤ 2 t G across every coordinate axis and every prescribed single-sector sequence. (5) Moving pairs, off-diagonal minimum, and single macroscopic mode (ground_distances, canonical_distances, thermal_distances, thermal_fixed_distances): in both ensembles at T = 0 (across the open band, uniformly over all ground vectors including crossings) and at every fixed 0 < T ≤ t, finite-volume correlations g_ℓ(x, y) are real and nonnegative, converge uniformly to m outside a tolerance-dependent finite displacement set (hence along every pair sequence with diverging periodic distance), have off-diagonal minimum converging to m, and obey ‖∑_y g_ℓ(x, y) f(y)‖ < ε V on the zero-sum subspace with ‖f‖_∞ ≤ 1, confirming that the k = 0 constant mode is the sole macroscopic eigenvalue. Convergence of Υ_ℓ, equality Υ = D, and stiffness along cooling sequences T_ℓ ↓ 0 are not claimed.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Bose–Einstein Condensation and Superfluid Stiffness of the Three-Dimensional Spin-1/2 XY Model in a Longitudinal Field",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "Self-contained formal proof in Lean 4.36.0 (250 module files, 38,313 physical lines) resolving all-density and nonzero-field Bose–Einstein condensation, arbitrary single-sector canonical equivalence, moving-pair and off-diagonal-minimum long-range order, periodic superfluid stiffness (helicity modulus), and volume-first optical Drude weight for the three-dimensional simple-cubic spin-1/2 XY model at T = 0 and in explicit fixed positive-temperature intervals without reflection positivity. Key original ingredients developed in this package include: creative-telescoping cubic walk return recurrences and exact trigonometric moment bounds; a variable-degree affine test function and Young-type thermal duality closing the infrared budget across all minority densities r ∈ (0, 1/2] with θ ≤ r²/1000 (and θ ≤ ξ²/25000 at fixed field); folded two-copy adjacent-crossing bounds and finite-volume supporting fields for arbitrary canonical sequences; real-analytic branch continuation across level crossings and single-anchor cyclic-line phase deformations giving the explicit ground-state stiffness bound liminf Υ_ℓ ≥ 2 t (m/6)⁴; finite-difference local sign rules and thermodynamic entropy variational principles establishing neutral uniqueness and strict positive-temperature equation of state for 0 < T ≤ t; a spatially inverted double-copy reflected trace retaining exact single-number projections under real twists of scale V^(-1/2) on short imaginary-time intervals, producing both fixed-sector infrared clipping and strict positive-temperature helicity modulus bounds in every axis; and a torus strip-exchange permutation of translated copies establishing moving-pair convergence, off-diagonal minimum convergence, and the single-macroscopic-mode bound. See docs/Proof.md for the full proof roadmap."
+    },
+    {
+      "title": "A Lattice Model of Liquid Helium, I",
+      "authors": [
+        {
+          "name": "Takeo Matsubara"
+        },
+        {
+          "name": "Hirotsugu Matsuda"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1143/PTP.16.569",
+      "location": "Progress of Theoretical Physics 16(6), 569–582 (1956)",
+      "note": "Foundational mapping between the lattice hard-core Bose gas and the spin-1/2 quantum XY/XXZ ferromagnet in a longitudinal magnetic field. No result from this paper is assumed."
+    },
+    {
+      "title": "Phase transitions in quantum spin systems with isotropic and nonisotropic interactions",
+      "authors": [
+        {
+          "name": "Freeman J. Dyson"
+        },
+        {
+          "name": "Elliott H. Lieb"
+        },
+        {
+          "name": "Barry Simon"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/BF01106729",
+      "location": "Journal of Statistical Physics 18(4), 335–383 (1978)",
+      "note": "Classic reflection-positivity proof of finite-temperature long-range order in the three-dimensional spin-1/2 XY model at zero magnetic field (h = 0) on even-side periodic tori. Here reflection positivity is bypassed to cover all unsaturated fields, odd side lengths, arbitrary canonical sequences, and superfluid stiffness."
+    },
+    {
+      "title": "Long range order in the anisotropic quantum ferromagnetic Heisenberg model",
+      "authors": [
+        {
+          "name": "Tom Kennedy"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/BF01206139",
+      "location": "Communications in Mathematical Physics 100(3), 447–462 (1985)",
+      "note": "Background reflection-positivity result for finite-temperature transverse long-range order in anisotropic quantum ferromagnets at zero field. No theorem from this paper is assumed."
+    },
+    {
+      "title": "The XY model has long-range order for all spins and all dimensions greater than one",
+      "authors": [
+        {
+          "name": "Tom Kennedy"
+        },
+        {
+          "name": "Elliott H. Lieb"
+        },
+        {
+          "name": "B. Sriram Shastry"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.61.2582",
+      "location": "Physical Review Letters 61(22), 2582–2584 (1988)",
+      "note": "Zero-temperature, zero-field reflection-positivity proof of long-range order in the quantum XY model in dimensions d ≥ 2. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Bose-Einstein quantum phase transition in an optical lattice model",
+      "authors": [
+        {
+          "name": "Michael Aizenman"
+        },
+        {
+          "name": "Elliott H. Lieb"
+        },
+        {
+          "name": "Robert Seiringer"
+        },
+        {
+          "name": "Jan Philip Solovej"
+        },
+        {
+          "name": "Jakob Yngvason"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevA.70.023612",
+      "location": "Physical Review A 70(2), 023612 (2004)",
+      "note": "Proves finite-temperature Bose–Einstein condensation for hard-core bosons on the three-dimensional cubic lattice at half filling (ρ = 1/2, h = 0) via reflection positivity and explicitly notes that away from half filling reflection positivity fails and BEC remains open. No theorem from this paper is assumed."
+    },
+    {
+      "title": "The Mathematics of the Bose Gas and its Condensation",
+      "authors": [
+        {
+          "name": "Elliott H. Lieb"
+        },
+        {
+          "name": "Robert Seiringer"
+        },
+        {
+          "name": "Jan Philip Solovej"
+        },
+        {
+          "name": "Jakob Yngvason"
+        }
+      ],
+      "type": "book",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/b137508",
+      "location": "Oberwolfach Seminars, Vol. 34, Birkhäuser Verlag (2005)",
+      "note": "Standard monograph summarizing rigorous results and open problems on Bose–Einstein condensation in continuum and hard-core lattice Bose gases. No theorem from this monograph is assumed."
+    },
+    {
+      "title": "Random loop representations for quantum spin systems",
+      "authors": [
+        {
+          "name": "Daniel Ueltschi"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1063/1.4817865",
+      "location": "Journal of Mathematical Physics 54(8), 083301 (2013)",
+      "note": "Background probabilistic representation of quantum XY and Heisenberg models via random loop measures. No result from this paper is assumed."
+    },
+    {
+      "title": "Helicity Modulus, Superfluidity, and Scaling in Isotropic Systems",
+      "authors": [
+        {
+          "name": "Michael E. Fisher"
+        },
+        {
+          "name": "Michael N. Barber"
+        },
+        {
+          "name": "David Jasnow"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevA.8.1111",
+      "location": "Physical Review A 8(2), 1111–1125 (1973)",
+      "note": "Foundational definition of the helicity modulus (superfluid stiffness) from the second derivative of free energy with respect to a uniform phase twist. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Theory of the Insulating State",
+      "authors": [
+        {
+          "name": "Walter Kohn"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRev.133.A171",
+      "location": "Physical Review 133(1A), A171–A181 (1964)",
+      "note": "Foundational flux-curvature characterization of metallic/superconducting charge stiffness. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Twisted boundary conditions and effective mass in Heisenberg-Ising and Hubbard rings",
+      "authors": [
+        {
+          "name": "B. Sriram Shastry"
+        },
+        {
+          "name": "Bill Sutherland"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.65.243",
+      "location": "Physical Review Letters 65(2), 243–246 (1990)",
+      "note": "Background context relating twisted-boundary curvature to diamagnetic contact and paramagnetic current-response terms. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Insulator, metal, or superconductor: The criteria",
+      "authors": [
+        {
+          "name": "D. J. Scalapino"
+        },
+        {
+          "name": "S. R. White"
+        },
+        {
+          "name": "S. Zhang"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.47.7995",
+      "location": "Physical Review B 47(13), 7995–8007 (1993)",
+      "note": "Background reference distinguishing the uniform-limit optical Drude weight D from the static superfluid stiffness (helicity modulus) Υ. Here 0 < liminf Υ_ℓ ≤ limsup Υ_ℓ ≤ D ≤ 2 t G is proved directly from the microscopic Hamiltonian."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/takkyu2/square-xy-bec-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization (Zenodo Concept DOI https://doi.org/10.5281/zenodo.25408318; Hexagon 2612.04243; Palomar PALOMAR-2026-12-19-000307) establishing zero-temperature BEC and optical Drude weight in the two-dimensional square-lattice hard-core Bose gas. Twenty-four foundation modules (Statement, LocalAlgebra, FiniteState, Fold, Agreement, Characters, Clustering, Comparison, Condensation, CurrentBounds, Exchange, Fourier, Gibbs, Kubo, Moments, OpticalResponse, Paths, Pressure, SectorSigns, Shell, SpectralLines, Symmetry, Thermodynamics, Variation) and the ground-state wrappers in Solution.lean are adapted from two to three dimensions; there is no Lake dependency. All three-dimensional walk bounds, variable-degree thermal duality, canonical ground sectors and supporting fields, ground-state twist stiffness, positive-temperature thermodynamics/sign rules/strict equation of state/canonical equivalence/optical response/BEC/reflected-trace stiffness, and moving-pair distance theorems are original to this repository."
+    },
+    {
+      "id": "https://github.com/takkyu2/bm-cylinder-z-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization (Zenodo Concept DOI https://doi.org/10.5281/zenodo.25695899; Hexagon 2612.09602) from which this package adapts the local Linux verification script structure (scripts/audit.py, scripts/verify.sh, scripts/compare.sh, scripts/bwrap-threads.sh, scripts/measure.py, scripts/environment.sh). No mathematical module is shared and there is no Lake dependency."
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.stat-mech"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B20",
+      "82B26"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0 on an x86_64 Linux verification host.",
+        "prompting_notes": "The author specified the three-dimensional spin-1/2 simple-cubic XY model, the 37 formalization targets (cubic walks, thermal duality, zero-temperature and positive-temperature grand-canonical and arbitrary-canonical BEC, periodic helicity modulus, optical Drude weight, and moving-pair spatial correlations), proof boundaries, and verification constraints (zero sorryAx, standard three axioms only, and dual-kernel comparison via Lean and con-ron)."
+      }
+    ]
+  },
+  "status": {
+    "scope": "All 37 comparison targets listed in comparator.json (CubicXY.six_returns in CubicXY/Series.lean and 36 targets in Solution.lean) and their complete 248-module proof closure (Solution.lean plus 247 modules under CubicXY/) are proved directly with zero sorry placeholders and no import of Challenge.lean. Challenge.lean imports only Mathlib, reproduces the public model definitions from CubicXY/Statement.lean and the seven model extension files verbatim, and uses 37 private axiom spec_* slots strictly confined to the specification file. Axioms.lean checks all 37 target types and prints axioms for 177 public and intermediate declarations.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      { "declaration": "CubicXY.six_returns", "file": "CubicXY/Series.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.walk_decay", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.walk_tail", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.dispersion_returns", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.thermal_dual", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.nonvacuity", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.thermodynamic", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.periodic", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.interior", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.neutral", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.cooling", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.smooth_pressure", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.optical_limit", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.equation_of_state", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.longitudinal_sign", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.ground_order", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.ground_drude", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.ground_sectors", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.real_finite_order", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.canonical_ground", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.finite_twist", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.ground_stiffness", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.canonical_stiffness", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.thermal_pressure", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.thermal_equation", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.thermal_canonical", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.thermal_twist", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.thermal_optics", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.thermal_order", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.thermal_field_order", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.thermal_fixed_order", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.thermal_field_stiffness", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.thermal_fixed_stiffness", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.ground_distances", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.canonical_distances", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.thermal_distances", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] },
+      { "declaration": "CubicXY.thermal_fixed_distances", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": [] }
+    ]
+  },
+  "fidelity": {
+    "divergences": "Conventions: the model is the pure nearest-neighbor spin-1/2 XY / hard-core Bose gas (zero density-density coupling K = 0) on simple cubic tori of side ℓ = L + 4 ≥ 4 (indexed by L : ℕ so every undirected nearest-neighbor edge appears exactly once in hamiltonian t μ L, with no parity restriction on ℓ). In spin-1/2 notation -J ∑_{⟨x,y⟩} (S_x^x S_y^x + S_x^y S_y^y) - h ∑_x S_x^z, the parameters satisfy t = J/2 > 0, μ = h, n_x = S_x^z + 1/2, and the constant shift (h/2) V alters energy per site by h/2 (and pressure by -h/2) without affecting ground states, Gibbs states, correlators, helicity modulus, or Drude weight; band t = (-6t, 6t) = (-3J, 3J). Units satisfy ℏ = k_B = 1 and unit lattice spacing. Totalized definitions and side conditions: (1) boxPressure, pressure, condensate, drude, and groundFree use Mathlib's totalized sSup/sInf on ℝ; every theorem using them verifies nonemptiness and boundedness (and attainment by Ground/Minimizes states, nonnegativity of window on Local states, singleton uniqueness Optical t μ a E ↔ E = D in optical_limit/ground_drude/ground_stiffness, and attainment for admissible q in groundFree). (2) hotPressure and hotState use Mathlib's totalized limUnder; thermal_pressure and thermal_equation explicitly prove Tendsto convergence for all T > 0 (and 0 < T ≤ t for hotState). (3) filling, hotFilling, and helicity use Mathlib's totalized deriv; smooth_pressure, equation_of_state, and thermal_equation explicitly prove ContDiff ℝ 1 and HasDerivAt, while TwistRegular explicitly proves neighborhood differentiability of F, HasDerivAt F 0 0, DifferentiableAt ℝ (deriv F) 0, and equivalence with total-twist curvature φ = (L + 4) a. (4) Stiffness uses ℝ-valued Filter.liminf and Filter.limsup; squeeze_stiffness establishes both IsBoundedUnder (· ≥ ·) (from a strictly positive eventual lower bound c > 0) and IsBoundedUnder (· ≤ ·) (from the ν = 1 optical upper bound), preventing any unbounded fallback to 0. (5) thermalFilter uses Function.invFun for the operator equation ((ad H)² + ν²) Y = [H, J]; for Hermitian H and ν > 0 this linear map is strictly positive definite and bijective (proved in CubicXY/FilterEntries.lean: invertible), and kubo inverts H² + ν² I only at ν > 0. (6) hotBox and hotFree apply Real.log to the real trace of positive-definite (or admissible number-projected positive-semidefinite) exponentials, with strictly positive real trace guaranteed whenever q is admissible (n ≤ (L + 4)³, required in thermal_twist and DensitySeq). (7) Three helper definitions in Challenge.lean (Extremal, amplitude, fraction) are carried over from the Statement preamble and do not appear in the 37 theorem signatures. Quantitative scope and open questions: the internal proof establishes m > r/240 for T/t ≤ r²/1000 (CubicXY/GrandBEC.lean: Heat.bec and CubicXY/Budget.lean: Test.close_strong), while public canonical and grand-canonical order theorems report the clean bounds m > r/300 (with r ≥ ξ/4 at T = 0 and r ≥ ξ/5 for T/t ≤ ξ²/25000 at T > 0, giving m > ξ/1200 in both cases). At T = 0, liminf Υ_ℓ ≥ 2 t (m/6)⁴ is explicit; at T > 0, the lower bound liminf Υ_ℓ > 0 is qualitative (depending on t, T, μ via the real-twist strip argument). No claim is made regarding optimal critical temperatures, convergence of Υ_ℓ as ℓ → ∞, equality Υ = D, stiffness along cooling schedules T_ℓ ↓ 0, nonzero density-density interactions K ≠ 0, or real-frequency pointwise conductivity."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Verified directly on x86_64 Linux on 2026-12-28 UTC via scripts/verify.sh (clean build of Challenge and Solution with 248 proof modules, 0 warnings, scripts/audit.py sources/dependencies/axioms on all 37 targets and 177 axiom declarations, scripts/finite.py exact integer walk convolution, and scripts/compare.sh inside bubblewrap with both con-ron --jobs=2 --verified accepting 72,640 declarations in ~16 s and Lean 4.36.0's default kernel accepting all 37 targets; total wall time 851.37 s, peak sampled tree RSS 7.49 GiB), followed by post-rebase check and comment-only standalone packaging verified by exact non-comment Lean SHA-256 identity and offline PalomarSubmission static audit. These checks constitute a local self-assessment rather than hosted Palomar execution or independent peer review. See docs/Verification.md."
+  },
+  "alignment": {
+    "targets": [
+      "CubicXY.six_returns",
+      "CubicXY.walk_decay",
+      "CubicXY.walk_tail",
+      "CubicXY.dispersion_returns",
+      "CubicXY.thermal_dual",
+      "CubicXY.nonvacuity",
+      "CubicXY.thermodynamic",
+      "CubicXY.periodic",
+      "CubicXY.interior",
+      "CubicXY.neutral",
+      "CubicXY.cooling",
+      "CubicXY.smooth_pressure",
+      "CubicXY.optical_limit",
+      "CubicXY.equation_of_state",
+      "CubicXY.longitudinal_sign",
+      "CubicXY.ground_order",
+      "CubicXY.ground_drude",
+      "CubicXY.ground_sectors",
+      "CubicXY.real_finite_order",
+      "CubicXY.canonical_ground",
+      "CubicXY.finite_twist",
+      "CubicXY.ground_stiffness",
+      "CubicXY.canonical_stiffness",
+      "CubicXY.thermal_pressure",
+      "CubicXY.thermal_equation",
+      "CubicXY.thermal_canonical",
+      "CubicXY.thermal_twist",
+      "CubicXY.thermal_optics",
+      "CubicXY.thermal_order",
+      "CubicXY.thermal_field_order",
+      "CubicXY.thermal_fixed_order",
+      "CubicXY.thermal_field_stiffness",
+      "CubicXY.thermal_fixed_stiffness",
+      "CubicXY.ground_distances",
+      "CubicXY.canonical_distances",
+      "CubicXY.thermal_distances",
+      "CubicXY.thermal_fixed_distances"
+    ]
+  }
+}

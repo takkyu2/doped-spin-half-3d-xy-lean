@@ -1,0 +1,536 @@
+Source tree /home/kou/work/lean/doped-spin-half-3d-xy-lean/.lake/clean37.1dZ5NfQC/source
+Developer revision c1242e23b7b4b9bd35f6186cb2ef11c4ac7c3a71 from git archive with only pinned dependency cache restored
+2026-12-28T03:03:15Z
+Local verification 2026-12-28T03:03:15Z workspace=/home/kou/work/lean/doped-spin-half-3d-xy-lean/.lake/clean37.1dZ5NfQC/source/.lake/verify.sHTyRMNO
+JOBS=2 LEAN_NUM_THREADS=1 LEAN_IMPORT_WORKERS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONHASHSEED=0
+bubblewrap 0.12.0
+edbc45ca6d36a62a20856a62a2120ca62d736b00bf05327262d5c23acd18bf0a  /opt/palomar/bin/bwrap
+Fresh project build, dependency cache restored
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+Palomar tool fingerprints
+verify_submission 5671baebca65422b9d2d7f76f623aa7c7475f236ffd2d68d1eecef04a333cc9e
+submission_contract 264b7da57bd099b7cd4da15b580b32978671a60b8b396c60920f584176224cc3
+source_requirements 971950a45500ad8ba8c9061eb51716bc1c38f411ff877c447b6de527b23d2c6d
+con-ron v4.37.0-rc2 sha256=ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de
+Apache-2.0 sha256=cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+checkout files=278 bytes=1884749 limit=524288000
+proof, configuration and script inputs=263 sha256=8961854a178848eed18b3a4c312db259bdf2d88a8af1aab0e57c529cbc1c8345
+Palomar source rules (local) {'schema_version': 1, 'module_required': True, 'maximum_lines': 10000, 'files_checked': 250}, maximum=995
+Challenge lines=903 bytes=47026
+Solution import closure=248 project modules, independent of Challenge
+matched statement texts=37 private specification slots=37
+proof source declarations with forbidden primitives or extra axioms=0
+formalization.yaml passes Palomar's mechanical metadata contract
+sources status=0 seconds=0.31 largest_child_maxrss_KiB=104220 sampled_tree_rss_KiB=368 sampled_simultaneous_lean=0 samples=1
+dependency Cli 50810f72af7618bee62fe9800dc26e806c188703
+dependency LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+dependency Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+dependency aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+dependency batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+dependency importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+dependency mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+dependency plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+dependency proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+Challenge source dependencies 2 {'source_count': 2, 'dependencies': [{'repository': 'leanprover-community/mathlib4', 'provenance': 'allowlisted'}], 'untrusted_sources': [], 'trust_level': 'high'}
+dependencies status=0 seconds=0.26 largest_child_maxrss_KiB=89776 sampled_tree_rss_KiB=244 sampled_simultaneous_lean=0 samples=1
+cubic returns 1 1/6 5/72 155/3888 2485/93312 3619/186624
+finite status=0 seconds=0.03 largest_child_maxrss_KiB=13040 sampled_tree_rss_KiB=184 sampled_simultaneous_lean=0 samples=1
+✔ [18740/18749] Built CubicXY.PoleProbe (2.2s)
+✔ [18743/18749] Built CubicXY.FaceColour (2.2s)
+✔ [18745/18749] Built CubicXY.HotRigidity (1.9s)
+✔ [18747/18749] Built Solution (2.3s)
+Build completed successfully (18749 jobs).
+build status=0 seconds=592.55 largest_child_maxrss_KiB=3053572 sampled_tree_rss_KiB=4092936 sampled_simultaneous_lean=1 samples=593
+Python 3.12.3
+Linux x86_64
+9feb9f4da2ef18e9f123c800bc962feec87da8e65e3be45c976da3f882f66cab  Challenge.lean
+305fb2e8f6a48662f228b0a4c968bb4d21656cdcf4914f29c35f9b6f12489971  Solution.lean
+be2a8f3ac33877807db64a864e2ebfd17f2c28a0a5aa69c674e00459a3ac8241  comparator.json
+ef75f4493dbc5911f1495768a5159cb268fb65ab5753dfa1cb547158f3a4cee9  /home/kou/work/lean/doped-spin-half-3d-xy-lean/.lake/clean37.1dZ5NfQC/source/.lake/verify.sHTyRMNO/build.log
+axioms status=0 seconds=2.06 largest_child_maxrss_KiB=3753968 sampled_tree_rss_KiB=3960704 sampled_simultaneous_lean=1 samples=3
+CubicXY.six_returns (n : ℕ) (hn : n ≤ 5) :
+  CubicXY.walkMoment n =
+    if n = 0 then 1
+    else
+      if n = 1 then 1 / 6
+      else if n = 2 then 5 / 72 else if n = 3 then 155 / 3888 else if n = 4 then 2485 / 93312 else 3619 / 186624
+CubicXY.walk_decay (n : ℕ) (hn : 2 ≤ n) : 9 * ↑n ^ 3 * CubicXY.walkMoment n ^ 2 < 1
+CubicXY.walk_tail (N : ℕ) :
+  ∑ n ∈ Finset.range N, CubicXY.walkMoment n ≤ 27413 / 20736 + 3 / 10 ∧ Summable CubicXY.walkMoment
+CubicXY.dispersion_returns (L d n : ℕ) (hd : 0 < d) (hL : 2 * n * d < L + 4) :
+  (∑ p,
+        (((ZMod.stdAddChar (↑d * p.1)).re + (ZMod.stdAddChar (↑d * p.2.1)).re + (ZMod.stdAddChar (↑d * p.2.2)).re) /
+            3) ^
+          (2 * n)) /
+      CubicXY.volume L =
+    CubicXY.walkMoment n
+CubicXY.thermal_dual (a B k w C θ f v : ℝ) (ha : 0 ≤ a) (hB : 0 ≤ B) (hk : 0 < k) (hw : 0 < w) (hC : 0 < C) (ht : 0 ≤ θ)
+  (hf : 0 ≤ f) (hv : 0 ≤ v) (hc : (w * a ^ 2) ^ 2 ≤ C * a * w * B + 4 * θ ^ 2 * B ^ 2)
+  (hm : 4 * f ^ 3 * C ≤ 27 * k * v ^ 2) : f * a ≤ k * B + v / √w + θ * f ^ 2 / (2 * k * w)
+CubicXY.nonvacuity (t μ : ℝ) : (∀ (L : ℕ), ∃ ψ, CubicXY.Ground t μ L ψ) ∧ ∃ ω, CubicXY.Bulk t μ ω
+CubicXY.thermodynamic (t μ : ℝ) :
+  Filter.Tendsto (CubicXY.boxPressure t μ) Filter.atTop (nhds (CubicXY.pressure t μ)) ∧
+    (∃ ω, CubicXY.Minimizes t μ ω) ∧
+      ∀ (ω : CubicXY.State), CubicXY.Minimizes t μ ω → CubicXY.densityEnergy t μ ω = -CubicXY.pressure t μ
+CubicXY.periodic (t μ : ℝ) (ht : 0 < t) (ω : CubicXY.State) (h : CubicXY.Bulk t μ ω) : CubicXY.Minimizes t μ ω
+CubicXY.interior (t μ : ℝ) (ht : 0 < t) (hμ : μ ∈ CubicXY.band t) :
+  (∀ (L : ℕ) (ψ : CubicXY.Wave (CubicXY.Site L)),
+      CubicXY.Ground t μ L ψ →
+        0 < CubicXY.rho (CubicXY.inBox L ψ) ∧
+          CubicXY.rho (CubicXY.inBox L ψ) < 1 ∧ 0 < CubicXY.minority (CubicXY.inBox L ψ)) ∧
+    ∀ (ω : CubicXY.State), CubicXY.Minimizes t μ ω → 0 < CubicXY.rho ω ∧ CubicXY.rho ω < 1 ∧ 0 < CubicXY.minority ω
+CubicXY.neutral (t μ : ℝ) (ht : 0 < t) (hμ : μ ∈ CubicXY.band t) (ω : CubicXY.State) (h : CubicXY.Minimizes t μ ω)
+  (w : CubicXY.Word CubicXY.Cell) :
+  CubicXY.charge w = 0 →
+    (∀ (η : CubicXY.State), CubicXY.Minimizes t μ η → ω w = η w) ∧
+      ∀ (ε : ℝ),
+        0 < ε →
+          ∀ᶠ (L : ℕ) in Filter.atTop,
+            ∀ (ψ : CubicXY.Wave (CubicXY.Site L)), CubicXY.Ground t μ L ψ → dist (CubicXY.inBox L ψ w) (ω w) < ε
+CubicXY.cooling (t μ : ℝ) (ht : 0 < t) (hμ : μ ∈ CubicXY.band t) :
+  ∃ ω,
+    CubicXY.Minimizes t μ ω ∧
+      CubicXY.Symmetric ω ∧
+        (∀ (η : CubicXY.State), CubicXY.Minimizes t μ η → CubicXY.Symmetric η → η = ω) ∧
+          Filter.Tendsto (fun p => CubicXY.gibbs t μ p.1 p.2) Filter.atTop (nhds ω) ∧
+            ∃ g,
+              (∀ (L : ℕ), Filter.Tendsto (fun β => CubicXY.gibbs t μ β L) Filter.atTop (nhds (g L))) ∧
+                Filter.Tendsto g Filter.atTop (nhds ω)
+CubicXY.smooth_pressure (t : ℝ) (ht : 0 < t) :
+  ContDiff ℝ 1 (CubicXY.pressure t) ∧
+    (∀ (μ : ℝ) (ω : CubicXY.State), CubicXY.Minimizes t μ ω → HasDerivAt (CubicXY.pressure t) (CubicXY.rho ω) μ) ∧
+      Continuous (CubicXY.filling t) ∧
+        Filter.Tendsto (CubicXY.filling t) (nhdsWithin (-6 * t) (Set.Ioi (-6 * t))) (nhds 0) ∧
+          Filter.Tendsto (CubicXY.filling t) (nhdsWithin (6 * t) (Set.Iio (6 * t))) (nhds 1)
+CubicXY.optical_limit (t μ : ℝ) (ht : 0 < t) (hμ : μ ∈ CubicXY.band t) (ω : CubicXY.State)
+  (h : CubicXY.Minimizes t μ ω) :
+  (∀ (a : CubicXY.Axis), CubicXY.corr ω 0 (CubicXY.step a) = ↑(CubicXY.G ω)) ∧
+    0 < CubicXY.G ω ∧
+      CubicXY.G ω ≤ CubicXY.minority ω ∧
+        ∃ D,
+          (∀ (a : CubicXY.Axis) (E : ℝ), CubicXY.Optical t μ a E ↔ E = D) ∧
+            2 * t * CubicXY.condensate ω ^ 2 / CubicXY.G ω ≤ D ∧ D ≤ 2 * t * CubicXY.G ω
+CubicXY.equation_of_state (t : ℝ) (ht : 0 < t) :
+  ContDiff ℝ 1 (CubicXY.pressure t) ∧
+    (∀ (μ : ℝ) (ω : CubicXY.State), CubicXY.Minimizes t μ ω → HasDerivAt (CubicXY.pressure t) (CubicXY.rho ω) μ) ∧
+      Continuous (CubicXY.filling t) ∧
+        StrictMonoOn (CubicXY.filling t) (CubicXY.band t) ∧ Set.BijOn (CubicXY.filling t) (CubicXY.band t) (Set.Ioo 0 1)
+CubicXY.longitudinal_sign (t μ : ℝ) (ht : 0 < t) (hμ : μ ∈ CubicXY.band t) (ω : CubicXY.State)
+  (h : CubicXY.Minimizes t μ ω) :
+  CubicXY.filling t μ = CubicXY.rho ω ∧
+    (μ < 0 → CubicXY.rho ω < 1 / 2) ∧ (μ = 0 → CubicXY.rho ω = 1 / 2) ∧ (0 < μ → 1 / 2 < CubicXY.rho ω)
+CubicXY.ground_order (t μ : ℝ) (ht : 0 < t) (hμ : μ ∈ CubicXY.band t) (ω : CubicXY.State)
+  (h : CubicXY.Minimizes t μ ω) :
+  0 < CubicXY.minority ω / 300 ∧
+    CubicXY.minority ω / 300 < CubicXY.condensate ω ∧
+      (1 - |μ| / (6 * t)) / 1200 < CubicXY.condensate ω ∧
+        Filter.Tendsto (CubicXY.corr ω 0) Filter.cofinite (nhds ↑(CubicXY.condensate ω)) ∧
+          ∀ (ε : ℝ),
+            0 < ε →
+              ∀ᶠ (L : ℕ) in Filter.atTop,
+                ∀ (ψ : CubicXY.Wave (CubicXY.Site L)),
+                  CubicXY.Ground t μ L ψ →
+                    |(∑ x, (CubicXY.ev ψ (CubicXY.hop 0 x)).re) / CubicXY.volume L - CubicXY.condensate ω| < ε
+CubicXY.ground_drude (t μ : ℝ) (ht : 0 < t) (hμ : μ ∈ CubicXY.band t) (ω : CubicXY.State)
+  (h : CubicXY.Minimizes t μ ω) :
+  0 < 2 * t * CubicXY.minority ω / 300 ^ 2 ∧
+    2 * t * CubicXY.minority ω / 300 ^ 2 < 2 * t * CubicXY.condensate ω ^ 2 / CubicXY.G ω ∧
+      ∃ D,
+        (∀ (a : CubicXY.Axis) (E : ℝ), CubicXY.Optical t μ a E ↔ E = D) ∧
+          2 * t * CubicXY.condensate ω ^ 2 / CubicXY.G ω ≤ D ∧ D ≤ 2 * t * CubicXY.G ω
+CubicXY.ground_sectors (t : ℝ) (ht : 0 < t) (L : ℕ) :
+  (∀ n ≤ Fintype.card (CubicXY.Site L),
+      (∃ ψ, CubicXY.Canonical t L n ψ) ∧
+        ∃ μ,
+          ∀ (ψ : CubicXY.Wave (CubicXY.Site L)),
+            CubicXY.Canonical t L n ψ ↔ CubicXY.Fixed n ψ ∧ CubicXY.Ground t μ L ψ) ∧
+    ∀ (μ : ℝ) (m n : ℕ) (ψ φ : CubicXY.Wave (CubicXY.Site L)),
+      CubicXY.Ground t μ L ψ → CubicXY.Fixed m ψ → CubicXY.Ground t μ L φ → CubicXY.Fixed n φ → n ≤ m + 1
+CubicXY.real_finite_order (t μ : ℝ) (ht : 0 < t) (L : ℕ) (ψ : CubicXY.Wave (CubicXY.Site L))
+  (h : CubicXY.Ground t μ L ψ) :
+  (∑ x, CubicXY.ev ψ (CubicXY.hop 0 x)) / ↑(CubicXY.volume L) =
+    ↑((∑ x, (CubicXY.ev ψ (CubicXY.hop 0 x)).re) / CubicXY.volume L)
+CubicXY.canonical_ground (t ρ : ℝ) (ht : 0 < t) (hρ : ρ ∈ Set.Ioo 0 1) (N : ℕ → ℕ) (hN : CubicXY.DensitySeq N ρ) :
+  ∃ μ ω D,
+    μ ∈ CubicXY.band t ∧
+      CubicXY.filling t μ = ρ ∧
+        CubicXY.Minimizes t μ ω ∧
+          CubicXY.Symmetric ω ∧
+            CubicXY.rho ω = ρ ∧
+              (∀ (w : CubicXY.Word CubicXY.Cell) (ε : ℝ),
+                  0 < ε →
+                    ∀ᶠ (L : ℕ) in Filter.atTop,
+                      ∀ (ψ : CubicXY.Wave (CubicXY.Site L)),
+                        CubicXY.Canonical t L (N L) ψ → dist (CubicXY.inBox L ψ w) (ω w) < ε) ∧
+                0 < min ρ (1 - ρ) / 300 ∧
+                  min ρ (1 - ρ) / 300 < CubicXY.condensate ω ∧
+                    Filter.Tendsto (CubicXY.corr ω 0) Filter.cofinite (nhds ↑(CubicXY.condensate ω)) ∧
+                      (∀ (ε : ℝ),
+                          0 < ε →
+                            ∀ᶠ (L : ℕ) in Filter.atTop,
+                              ∀ (ψ : CubicXY.Wave (CubicXY.Site L)),
+                                CubicXY.Canonical t L (N L) ψ →
+                                  |(∑ x, (CubicXY.ev ψ (CubicXY.hop 0 x)).re) / CubicXY.volume L -
+                                        CubicXY.condensate ω| <
+                                    ε) ∧
+                        0 < 2 * t * min ρ (1 - ρ) / 300 ^ 2 ∧
+                          2 * t * min ρ (1 - ρ) / 300 ^ 2 < D ∧
+                            2 * t * CubicXY.condensate ω ^ 2 / CubicXY.G ω ≤ D ∧
+                              D ≤ 2 * t * CubicXY.G ω ∧
+                                ∀ (a : CubicXY.Axis) (E : ℝ),
+                                  (CubicXY.Optical t μ a E ↔ E = D) ∧ (CubicXY.FixedOptical t N a E ↔ E = D)
+CubicXY.finite_twist (t μ : ℝ) (ht : 0 < t) (L : ℕ) (k : CubicXY.Axis) :
+  (CubicXY.TwistRegular L (CubicXY.groundFree t μ L none k) ∧
+      ∃ ψ,
+        CubicXY.Ground t μ L ψ ∧
+          (∃ n, CubicXY.Fixed n ψ) ∧
+            0 ≤ CubicXY.helicity L (CubicXY.groundFree t μ L none k) ∧
+              ∀ (ν : ℝ), 0 < ν → CubicXY.helicity L (CubicXY.groundFree t μ L none k) ≤ CubicXY.kubo t μ k ν L ψ) ∧
+    ∀ (n : ℕ) (ψ : CubicXY.Wave (CubicXY.Site L)),
+      CubicXY.Canonical t L n ψ →
+        CubicXY.TwistRegular L (CubicXY.groundFree t 0 L (some n) k) ∧
+          0 ≤ CubicXY.helicity L (CubicXY.groundFree t 0 L (some n) k) ∧
+            ∀ (ν : ℝ), 0 < ν → CubicXY.helicity L (CubicXY.groundFree t 0 L (some n) k) ≤ CubicXY.kubo t 0 k ν L ψ
+CubicXY.ground_stiffness (t μ : ℝ) (ht : 0 < t) (hμ : μ ∈ CubicXY.band t) (ω : CubicXY.State)
+  (h : CubicXY.Minimizes t μ ω) (k : CubicXY.Axis) :
+  CubicXY.Optical t μ k (CubicXY.drude t μ k) ∧
+    CubicXY.Stiffness (fun L => CubicXY.groundFree t μ L none k) (CubicXY.drude t μ k) ∧
+      2 * t * (CubicXY.condensate ω / 6) ^ 4 ≤
+        Filter.liminf (fun L => CubicXY.helicity L (CubicXY.groundFree t μ L none k)) Filter.atTop
+CubicXY.canonical_stiffness (t ρ : ℝ) (ht : 0 < t) (hρ : ρ ∈ Set.Ioo 0 1) (N : ℕ → ℕ) (hN : CubicXY.DensitySeq N ρ) :
+  ∃ μ ω D,
+    μ ∈ CubicXY.band t ∧
+      CubicXY.filling t μ = ρ ∧
+        CubicXY.Minimizes t μ ω ∧
+          CubicXY.rho ω = ρ ∧
+            ∀ (k : CubicXY.Axis),
+              CubicXY.Optical t μ k D ∧
+                CubicXY.FixedOptical t N k D ∧
+                  CubicXY.Stiffness (fun L => CubicXY.groundFree t 0 L (some (N L)) k) D ∧
+                    2 * t * (CubicXY.condensate ω / 6) ^ 4 ≤
+                      Filter.liminf (fun L => CubicXY.helicity L (CubicXY.groundFree t 0 L (some (N L)) k)) Filter.atTop
+CubicXY.thermal_pressure (t T μ : ℝ) (hT : 0 < T) :
+  Filter.Tendsto (CubicXY.hotBox t T μ) Filter.atTop (nhds (CubicXY.hotPressure t T μ)) ∧
+    CubicXY.pressure t μ ≤ CubicXY.hotPressure t T μ ∧ CubicXY.hotPressure t T μ ≤ CubicXY.pressure t μ + T * Real.log 2
+CubicXY.thermal_equation (t T : ℝ) (hT : 0 < T) (ht : T ≤ t) :
+  ContDiff ℝ 1 (CubicXY.hotPressure t T) ∧
+    Continuous (CubicXY.hotFilling t T) ∧
+      StrictMono (CubicXY.hotFilling t T) ∧
+        Set.BijOn (CubicXY.hotFilling t T) Set.univ (Set.Ioo 0 1) ∧
+          Continuous (CubicXY.hotState t T) ∧
+            ∀ (μ : ℝ),
+              Filter.Tendsto (CubicXY.gibbs t μ T⁻¹) Filter.atTop (nhds (CubicXY.hotState t T μ)) ∧
+                CubicXY.TI (CubicXY.hotState t T μ) ∧
+                  CubicXY.Symmetric (CubicXY.hotState t T μ) ∧
+                    HasDerivAt (CubicXY.hotPressure t T) (CubicXY.rho (CubicXY.hotState t T μ)) μ ∧
+                      (μ < 0 → CubicXY.rho (CubicXY.hotState t T μ) < 1 / 2) ∧
+                        (μ = 0 → CubicXY.rho (CubicXY.hotState t T μ) = 1 / 2) ∧
+                          (0 < μ → 1 / 2 < CubicXY.rho (CubicXY.hotState t T μ))
+CubicXY.thermal_canonical (t T ρ : ℝ) (hT : 0 < T) (ht : T ≤ t) (hρ : ρ ∈ Set.Ioo 0 1) :
+  ∃ μ,
+    CubicXY.hotFilling t T μ = ρ ∧
+      ∀ (N : ℕ → ℕ),
+        CubicXY.DensitySeq N ρ →
+          Filter.Tendsto (fun L => CubicXY.fixedHeat t T L (N L)) Filter.atTop (nhds (CubicXY.hotState t T μ)) ∧
+            Filter.Tendsto
+              (fun L => T * Real.log (Matrix.trace (CubicXY.hotWeight t T 0 L (some (N L)))).re / CubicXY.volume L)
+              Filter.atTop (nhds (CubicXY.hotPressure t T μ - μ * ρ))
+CubicXY.thermal_twist (t T μ : ℝ) (L : ℕ) (q : Option ℕ) (k : CubicXY.Axis) (ht : 0 < t) (hT : 0 < T)
+  (hq : ∀ (n : ℕ), q = some n → n ≤ Fintype.card (CubicXY.Site L)) :
+  CubicXY.TwistRegular L (CubicXY.hotFree t T μ L q k) ∧
+    0 ≤ CubicXY.helicity L (CubicXY.hotFree t T μ L q k) ∧
+      ∀ (ν : ℝ), 0 < ν → CubicXY.helicity L (CubicXY.hotFree t T μ L q k) ≤ CubicXY.hotKubo t T μ q k ν L
+CubicXY.thermal_optics (t T μ : ℝ) (hT : 0 < T) (ht : T ≤ t) :
+  ∃ D,
+    0 ≤ D ∧
+      D ≤ 2 * t * CubicXY.G (CubicXY.hotState t T μ) ∧
+        (∀ (k : CubicXY.Axis), CubicXY.HotOptical t T μ (fun x => none) k D) ∧
+          ∀ (N : ℕ → ℕ),
+            CubicXY.DensitySeq N (CubicXY.hotFilling t T μ) →
+              ∀ (k : CubicXY.Axis), CubicXY.HotOptical t T 0 (fun L => some (N L)) k D
+CubicXY.thermal_order (t T μ : ℝ) (hT : 0 < T) (ht : T ≤ t) :
+  Filter.Tendsto (CubicXY.corr (CubicXY.hotState t T μ) 0) Filter.cofinite
+      (nhds ↑(CubicXY.condensate (CubicXY.hotState t T μ))) ∧
+    Filter.Tendsto (fun L => CubicXY.hotRowMean L (CubicXY.gibbs t μ T⁻¹ L)) Filter.atTop
+        (nhds ↑(CubicXY.condensate (CubicXY.hotState t T μ))) ∧
+      (T / t ≤ CubicXY.minority (CubicXY.hotState t T μ) ^ 2 / 1000 →
+        0 < CubicXY.minority (CubicXY.hotState t T μ) / 300 ∧
+          CubicXY.minority (CubicXY.hotState t T μ) / 300 < CubicXY.condensate (CubicXY.hotState t T μ))
+CubicXY.thermal_field_order (t T μ : ℝ) (ht : 0 < t) (hT : 0 < T) (hμ : μ ∈ CubicXY.band t)
+  (hw : T / t ≤ (1 - |μ| / (6 * t)) ^ 2 / 25000) :
+  T ≤ t ∧
+    (1 - |μ| / (6 * t)) / 5 ≤ CubicXY.minority (CubicXY.hotState t T μ) ∧
+      T / t ≤ CubicXY.minority (CubicXY.hotState t T μ) ^ 2 / 1000 ∧
+        0 < (1 - |μ| / (6 * t)) / 1200 ∧ (1 - |μ| / (6 * t)) / 1200 < CubicXY.condensate (CubicXY.hotState t T μ)
+CubicXY.thermal_fixed_order (t T ρ : ℝ) (ht : 0 < t) (hT : 0 < T) (hρ : ρ ∈ Set.Ioo 0 1)
+  (hw : T / t ≤ min ρ (1 - ρ) ^ 2 / 1000) :
+  ∃ μ,
+    CubicXY.hotFilling t T μ = ρ ∧
+      0 < min ρ (1 - ρ) / 300 ∧
+        min ρ (1 - ρ) / 300 < CubicXY.condensate (CubicXY.hotState t T μ) ∧
+          Filter.Tendsto (CubicXY.corr (CubicXY.hotState t T μ) 0) Filter.cofinite
+              (nhds ↑(CubicXY.condensate (CubicXY.hotState t T μ))) ∧
+            ∀ (N : ℕ → ℕ),
+              CubicXY.DensitySeq N ρ →
+                Filter.Tendsto (fun L => CubicXY.fixedHeat t T L (N L)) Filter.atTop (nhds (CubicXY.hotState t T μ)) ∧
+                  Filter.Tendsto (fun L => CubicXY.hotRowMean L (CubicXY.fixedHeat t T L (N L))) Filter.atTop
+                    (nhds ↑(CubicXY.condensate (CubicXY.hotState t T μ)))
+CubicXY.thermal_field_stiffness (t T μ : ℝ) (ht : 0 < t) (hT : 0 < T) (hμ : μ ∈ CubicXY.band t)
+  (hw : T / t ≤ (1 - |μ| / (6 * t)) ^ 2 / 25000) :
+  ∃ D,
+    0 < D ∧
+      D ≤ 2 * t * CubicXY.G (CubicXY.hotState t T μ) ∧
+        (∀ (k : CubicXY.Axis),
+            CubicXY.HotOptical t T μ (fun x => none) k D ∧
+              CubicXY.Stiffness (fun L => CubicXY.hotFree t T μ L none k) D) ∧
+          ∀ (N : ℕ → ℕ),
+            CubicXY.DensitySeq N (CubicXY.hotFilling t T μ) →
+              ∀ (k : CubicXY.Axis),
+                CubicXY.HotOptical t T 0 (fun L => some (N L)) k D ∧
+                  CubicXY.Stiffness (fun L => CubicXY.hotFree t T 0 L (some (N L)) k) D
+CubicXY.thermal_fixed_stiffness (t T ρ : ℝ) (ht : 0 < t) (hT : 0 < T) (hρ : ρ ∈ Set.Ioo 0 1)
+  (hw : T / t ≤ min ρ (1 - ρ) ^ 2 / 1000) :
+  ∃ μ D,
+    CubicXY.hotFilling t T μ = ρ ∧
+      0 < D ∧
+        D ≤ 2 * t * CubicXY.G (CubicXY.hotState t T μ) ∧
+          (∀ (k : CubicXY.Axis),
+              CubicXY.HotOptical t T μ (fun x => none) k D ∧
+                CubicXY.Stiffness (fun L => CubicXY.hotFree t T μ L none k) D) ∧
+            ∀ (N : ℕ → ℕ),
+              CubicXY.DensitySeq N ρ →
+                ∀ (k : CubicXY.Axis),
+                  CubicXY.HotOptical t T 0 (fun L => some (N L)) k D ∧
+                    CubicXY.Stiffness (fun L => CubicXY.hotFree t T 0 L (some (N L)) k) D
+CubicXY.ground_distances (t μ : ℝ) (ht : 0 < t) (hμ : μ ∈ CubicXY.band t) (ω : CubicXY.State)
+  (h : CubicXY.Minimizes t μ ω) (ε : ℝ) :
+  0 < ε →
+    ∃ F,
+      ∀ᶠ (L : ℕ) in Filter.atTop,
+        ∀ (ψ : CubicXY.Wave (CubicXY.Site L)),
+          CubicXY.Ground t μ L ψ →
+            CubicXY.SpatialAt L (fun x y => CubicXY.ev ψ (CubicXY.hop x y)) (CubicXY.condensate ω) ε F
+CubicXY.canonical_distances (t μ : ℝ) (ht : 0 < t) (hμ : μ ∈ CubicXY.band t) (ω : CubicXY.State)
+  (h : CubicXY.Minimizes t μ ω) (N : ℕ → ℕ) (hn : CubicXY.DensitySeq N (CubicXY.filling t μ)) (ε : ℝ) :
+  0 < ε →
+    ∃ F,
+      ∀ᶠ (L : ℕ) in Filter.atTop,
+        ∀ (ψ : CubicXY.Wave (CubicXY.Site L)),
+          CubicXY.Canonical t L (N L) ψ →
+            CubicXY.SpatialAt L (fun x y => CubicXY.ev ψ (CubicXY.hop x y)) (CubicXY.condensate ω) ε F
+CubicXY.thermal_distances (t T μ : ℝ) (hT : 0 < T) (ht : T ≤ t) (ε : ℝ) :
+  0 < ε →
+    ∃ F,
+      ∀ᶠ (L : ℕ) in Filter.atTop,
+        CubicXY.SpatialAt L (CubicXY.hotMatrix L (CubicXY.gibbs t μ T⁻¹ L))
+          (CubicXY.condensate (CubicXY.hotState t T μ)) ε F
+CubicXY.thermal_fixed_distances (t T μ : ℝ) (hT : 0 < T) (ht : T ≤ t) (N : ℕ → ℕ)
+  (hn : CubicXY.DensitySeq N (CubicXY.hotFilling t T μ)) (ε : ℝ) :
+  0 < ε →
+    ∃ F,
+      ∀ᶠ (L : ℕ) in Filter.atTop,
+        CubicXY.SpatialAt L (CubicXY.hotMatrix L (CubicXY.fixedHeat t T L (N L)))
+          (CubicXY.condensate (CubicXY.hotState t T μ)) ε F
+'CubicXY.six_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.walk_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.walk_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.dispersion_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.thermal_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.nonvacuity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.thermodynamic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.neutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.cooling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.smooth_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.optical_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.equation_of_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.longitudinal_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.ground_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.ground_drude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.ground_sectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.real_finite_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.canonical_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.finite_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.ground_stiffness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.canonical_stiffness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.thermal_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.thermal_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.thermal_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.thermal_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.thermal_optics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.thermal_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.thermal_field_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.thermal_fixed_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.thermal_field_stiffness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.thermal_fixed_stiffness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.ground_distances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.canonical_distances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.thermal_distances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.thermal_fixed_distances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Walk.sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Minimizes.longitudinal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Ground.cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Ground.cubic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Test.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Test.mode_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Test.regime.test_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Grid.green_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Grid.inv_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Grid.binomial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.singularPart_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Grid.three_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Grid.selected_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Test.total_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Ground.order_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Grid.low_atom_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Minimizes.bec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Ground.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Ground.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Ground.count_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.field_for_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.selected_field_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.moving_minimizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.HasCount.kubo_bare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Common.moving_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Minimizes.order_along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.SimpleLevel.continuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.winning_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.FollowsBranch.vector_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.FollowsBranch.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.StaticProbe.kubo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.StaticProbe.tag_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.StaticProbe.edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Minimizes.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Minimizes.stiff_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Optical.stiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.mix_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.add_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.product_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.law_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.tiles_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.rate_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.rate_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.grand_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.near_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.Paired.blank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.Paired.linked_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.Paired.loss_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.Paired.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.Paired.real_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.pressure_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.strict_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.Equilibrium.holes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.Equilibrium.isotropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.levels_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.Levels.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.Levels.send_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.best_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.prescribed_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.Levels.mat_dexp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.Levels.curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.arc_under' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.static_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.Levels.invertible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.Levels.filtered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.Levels.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.Levels.spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.kubo_static' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.axis_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.Profile.cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.Profile.optical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.Levels.thermal_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.stack_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.interlayer_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.Levels.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.link_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.Hessian_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.strike' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.auxiliary_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Test.close_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.finite_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.momentum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.thermal_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.mode_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.grand_clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.long_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.total_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.Equilibrium.longitudinal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.thermal_major' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.bec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.mix_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.boundary_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.reflected_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.window_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.window_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.twist_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.colour_to_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.twist_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.sector_infrared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.sector_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.ThermalSeq.peak_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.fixed_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.fixed_low_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.plate_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.rising_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.ThermalSeq.anchored_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.ThermalSeq.pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.ThermalSeq.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.ThermalSeq.stiff_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.ThermalSeq.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.low_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.blocks_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.block_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.block_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.switched_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.switched_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.PairInvariant.at_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.switched_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.switched_backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.cold_real_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.reflect_cold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.reflect_hot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.hot_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.cold_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.OptimalBoxes.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.OptimalBoxes.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.SpectrumAt.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.OptimalBoxes.far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.Tracks.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.track_cold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.track_hot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.selected_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.Tracks.spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.cold_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicXY.Heat.hot_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+#check verified types=37
+#print axioms checked=177 standard whitelist only, sha256=873b97b785945fae3d03ae889d08ded04849d53f3f691cdcfc3895da90c26d83
+VM-only external kernel configuration {'con-ron': ['/opt/palomar/bin/con-ron', '--jobs=2', '--verified']}
+Resolving dependencies
+Building Challenge
+Build completed successfully (18252 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, CubicXY.six_returns, CubicXY.walk_decay, CubicXY.walk_tail, CubicXY.dispersion_returns, CubicXY.thermal_dual, CubicXY.nonvacuity, CubicXY.thermodynamic, CubicXY.periodic, CubicXY.interior, CubicXY.neutral, CubicXY.cooling, CubicXY.smooth_pressure, CubicXY.optical_limit, CubicXY.equation_of_state, CubicXY.longitudinal_sign, CubicXY.ground_order, CubicXY.ground_drude, CubicXY.ground_sectors, CubicXY.real_finite_order, CubicXY.canonical_ground, CubicXY.finite_twist, CubicXY.ground_stiffness, CubicXY.canonical_stiffness, CubicXY.thermal_pressure, CubicXY.thermal_equation, CubicXY.thermal_canonical, CubicXY.thermal_twist, CubicXY.thermal_optics, CubicXY.thermal_order, CubicXY.thermal_field_order, CubicXY.thermal_fixed_order, CubicXY.thermal_field_stiffness, CubicXY.thermal_fixed_stiffness, CubicXY.ground_distances, CubicXY.canonical_distances, CubicXY.thermal_distances, CubicXY.thermal_fixed_distances, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (18746 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, CubicXY.six_returns, CubicXY.walk_decay, CubicXY.walk_tail, CubicXY.dispersion_returns, CubicXY.thermal_dual, CubicXY.nonvacuity, CubicXY.thermodynamic, CubicXY.periodic, CubicXY.interior, CubicXY.neutral, CubicXY.cooling, CubicXY.smooth_pressure, CubicXY.optical_limit, CubicXY.equation_of_state, CubicXY.longitudinal_sign, CubicXY.ground_order, CubicXY.ground_drude, CubicXY.ground_sectors, CubicXY.real_finite_order, CubicXY.canonical_ground, CubicXY.finite_twist, CubicXY.ground_stiffness, CubicXY.canonical_stiffness, CubicXY.thermal_pressure, CubicXY.thermal_equation, CubicXY.thermal_canonical, CubicXY.thermal_twist, CubicXY.thermal_optics, CubicXY.thermal_order, CubicXY.thermal_field_order, CubicXY.thermal_fixed_order, CubicXY.thermal_field_stiffness, CubicXY.thermal_fixed_stiffness, CubicXY.ground_distances, CubicXY.canonical_distances, CubicXY.thermal_distances, CubicXY.thermal_fixed_distances, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running con-ron kernel on solution
+con-ron: accepted 72640 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+comparator status=0 seconds=256.32 largest_child_maxrss_KiB=1161364 sampled_tree_rss_KiB=7466700 sampled_simultaneous_lean=0 samples=257
+con-ron first_to_last_s=16.01 sampled_rss_KiB=519668 samples=17
+leanchecker first_to_last_s=183.12 sampled_rss_KiB=6727400 samples=184
+leanexport first_to_last_s=31.02 sampled_rss_KiB=7352456 samples=27
+Local verification passed 2026-12-28T03:17:26Z total_seconds=851
+whole status=0 seconds=851.37 largest_child_maxrss_KiB=3753968 sampled_tree_rss_KiB=7486416 sampled_simultaneous_lean=1 samples=851
+con-ron first_to_last_s=15.01 sampled_rss_KiB=562152 samples=16
+leanchecker first_to_last_s=183.13 sampled_rss_KiB=6722216 samples=184
+leanexport first_to_last_s=31.02 sampled_rss_KiB=7352456 samples=27
